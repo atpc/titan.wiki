@@ -1,1 +1,1 @@
-Welcome to the titan wiki!
+Welcome to the Titan wiki!
