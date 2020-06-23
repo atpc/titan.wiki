@@ -1,2 +1,2 @@
 **Guidelines**
-* [Human Verification](Human-Verification-Guideline)
+* [Human Authentication](Human-Authentication-Guideline)
