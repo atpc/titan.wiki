@@ -1,5 +1,7 @@
 ## Passwords
 
+Strong traditional passwords are generally hard to remember, which incentivises human users to pick weaker ones, or to reuse their passwords across multiple authentication instances. To avoid this, information about the potential benefits of using a passphrase instead of a traditional password should be provided by the human interface to your system (e.g. when being asked to create a password for a new account). Always assume a given user doesn't know much about authentication; relying on users being educated before they use your system is a recipe for weak passwords.
+
 ### Traditional
 
 * **At least 12 characters**: There's no widely agreed-upon minimum password length, but traditional passwords should be at least 12–14 characters long. Of course, longer passwords are always better.
