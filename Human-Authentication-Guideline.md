@@ -8,3 +8,7 @@
 * **No easy to guess patterns**: Even if a password uses more than 20 characters, it can still be vulnerable if it contains patterns (repetitions, enumerations, etc.) like `1234567891011121314`, `109876543210`, `hEl10$_hEl10$_hEl10$_hEl10$_`, `$arX37$arX37`, `helloHellohElloheLlo`.
 
 Titan is able to detect some of these weak passwords. _[Further Explanation Required]_
+
+## Additional Resources
+
+* [Authentication - Wikipedia](https://en.wikipedia.org/wiki/Authentication) (if you want to learn more about authentication in general)
