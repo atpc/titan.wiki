@@ -1,3 +1,9 @@
+## Table of Contents
+
+* [Passwords](#passwords)
+  * [Traditional](#traditional)
+* [Further Resources](#further-resources)
+
 ## Passwords
 
 Strong traditional passwords are generally hard to remember, which incentivises human users to pick weaker ones, or to reuse their passwords across multiple authentication instances. To avoid this, information about the potential benefits of using a passphrase instead of a traditional password should be provided by the human interface to your system (e.g. when being asked to create a password for a new account). Always assume a user doesn't know much about authentication; relying on users being educated before they use your system is a recipe for weak passwords.
@@ -11,6 +17,6 @@ Strong traditional passwords are generally hard to remember, which incentivises 
 
 Titan is able to detect some of these weak passwords. _[Further Explanation Required]_
 
-## Additional Resources
+## Further Resources
 
 * [Authentication - Wikipedia](https://en.wikipedia.org/wiki/Authentication) (if you want to learn more about authentication in general)
